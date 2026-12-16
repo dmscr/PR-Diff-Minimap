@@ -83,3 +83,5 @@ PR-Diff-Minimap/
 ├── manifest.json       # Manifest V3 configuration & GitHub host permissions
 └── README.md
 ```
+
+---
