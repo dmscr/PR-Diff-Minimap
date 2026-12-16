@@ -85,3 +85,12 @@ PR-Diff-Minimap/
 ```
 
 ---
+
+## 🛠️ Roadmap
+
+- [ ] **Hover Tooltip:** Display the filename and `+X / -Y` line count when hovering over a block on the minimap.
+- [ ] **Keyboard Shortcuts:** Jump to the next/previous major diff block (`Alt + J` / `Alt + K`).
+- [ ] **Theme Auto-Sync:** Dynamically match GitHub's Light, Dark, and High-Contrast color tokens.
+- [ ] **Firefox Add-on:** Add cross-browser compatibility for Firefox (`browser_specific_settings`).
+
+---
