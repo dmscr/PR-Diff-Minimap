@@ -8,10 +8,9 @@
 
 **A lightweight, zero-dependency browser extension that adds a VS Code-style colored scrollbar minimap to GitHub Pull Request diff pages.**
 
-[![Manifest V3](https://shields.io)](https://chrome.com)
-[![License: MIT](https://shields.io)](./LICENSE)
-[![Zero Dependencies](https://shields.io)](#)
-[![PRs Welcome](https://shields.io)](#contributing)
+![Manifest V3](https://img.shields.io/badge/Manifest-V3-blue)
+![License](https://img.shields.io/badge/License-MIT-green)
+![Size](https://img.shields.io/badge/Size-Tiny-lightgrey)
 
 [Features](#-features) • [Installation](#-installation) • [How It Works](#-how-it-works) • [Roadmap](#-roadmap) • [License](#-license)
 
