@@ -33,3 +33,26 @@ Reviewing large Pull Requests on GitHub often means endlessly scrolling to find 
 - **Live Viewport Indicator:** A translucent slider tracks your current scroll position relative to the entire Pull Request.
 - **SPA-Aware:** Automatically detects GitHub's Turbo/PJAX page transitions and dynamically recalculates when files expand, collapse, or lazy-load.
 - **Zero Dependencies & Privacy-First:** Built purely with Vanilla JavaScript, CSS, and Manifest V3. No build steps, no analytics, and zero external network requests.
+
+---
+
+## 🚀 Installation
+
+### Option 1: Load Unpacked (Developer Mode)
+Since this extension requires no build tools or bundlers, you can load it directly into any Chromium-based browser (Chrome, Brave, Edge, Arc):
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com
+   cd PR-Diff-Minimap
+   ```
+2. Open your browser and go to `chrome://extensions`.
+3. Toggle **Developer mode** ON in the top-right corner.
+4. Click **Load unpacked** and select the `PR-Diff-Minimap` directory.
+5. Navigate to any GitHub Pull Request and click the **Files changed** tab (`/pull/<id>/files`).
+
+### Option 2: Release Archive
+1. Download the latest `.zip` from the Releases page.
+2. Extract the archive and follow steps 2–5 above.
+
+---
