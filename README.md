@@ -64,3 +64,22 @@ Since this extension requires no build tools or bundlers, you can load it direct
 3. **Reactive Updates:** Uses a debounced `MutationObserver` and `ResizeObserver` to keep coordinates synced when GitHub lazy-loads large diffs or when files are toggled.
 
 ---
+
+## 📁 Project Structure
+
+```text
+PR-Diff-Minimap/
+├── assets/
+│   └── demo.gif        # Preview capture for README
+├── icons/
+│   ├── icon16.png
+│   ├── icon48.png
+│   └── icon128.png
+├── src/
+│   ├── content.js      # DOM scanner, minimap renderer, and scroll sync
+│   └── styles.css      # Minimalist overlay & hover state styling
+├── .gitignore
+├── LICENSE
+├── manifest.json       # Manifest V3 configuration & GitHub host permissions
+└── README.md
+```
