@@ -93,16 +93,13 @@ PR-Diff-Minimap/
 - [ ] **Theme Auto-Sync:** Dynamically match GitHub's Light, Dark, and High-Contrast color tokens.
 - [ ] **Firefox Add-on:** Add cross-browser compatibility for Firefox (`browser_specific_settings`).
 
----
 
-## 🤝 Contributing
+## 🔒 Privacy Policy
 
-Contributions are what make the open-source community great. Any contributions you make are **greatly appreciated**.
-
-1. Fork the Project
-2. Create your Feature Branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your Changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the Branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
+**PR-Diff Minimap** runs 100% locally in your browser. It only activates on `https://github.com*` pages to read the DOM structure of the diff view. It does not collect, store, or transmit any code, browsing history, or user data.
 
 ---
+
+## 📄 License
+
+Distributed under the **MIT License**. See [`LICENSE`](./LICENSE) for more information.
