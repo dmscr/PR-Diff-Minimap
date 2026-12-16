@@ -93,6 +93,7 @@ PR-Diff-Minimap/
 - [ ] **Theme Auto-Sync:** Dynamically match GitHub's Light, Dark, and High-Contrast color tokens.
 - [ ] **Firefox Add-on:** Add cross-browser compatibility for Firefox (`browser_specific_settings`).
 
+---
 
 ## 🔒 Privacy Policy
 
