@@ -56,3 +56,11 @@ Since this extension requires no build tools or bundlers, you can load it direct
 2. Extract the archive and follow steps 2–5 above.
 
 ---
+
+## ⚙️ How It Works
+
+1. **DOM Scanning:** When landing on a `/files` view, the content script queries `.js-file` containers and maps the vertical bounding boxes of `.blob-code-addition` and `.blob-code-deletion` rows.
+2. **Overlay Rendering:** Injects a fixed-position `<canvas>` track (`14px` wide) along the right viewport edge and paints color-coded diff markers scaled to `document.documentElement.scrollHeight`.
+3. **Reactive Updates:** Uses a debounced `MutationObserver` and `ResizeObserver` to keep coordinates synced when GitHub lazy-loads large diffs or when files are toggled.
+
+---
