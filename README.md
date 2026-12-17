@@ -22,7 +22,6 @@
 
 Reviewing large Pull Requests on GitHub often means endlessly scrolling to find where the actual logic changed among dozens of lockfile updates or minor tweaks. **PR-Diff Minimap** injects a sleek, non-intrusive visual map along the right edge of your browser window, highlighting additions and deletions proportionally so you can navigate massive diffs in a single click.
 
-![PR-Diff Minimap Demo](./assets/demo.gif)
 
 ---
 
