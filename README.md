@@ -1,12 +1,8 @@
-# PR-Diff-Minimap
-• Adds a VS Code-style colored scrollbar minimap to long GitHub Pull Request pages so you can visually jump directly to massive blocks of red (deletions) or green (additions) without endless scrolling.
-
-
 <div align="center">
 
 # 🗺️ PR-Diff Minimap
 
-**A lightweight, zero-dependency browser extension that adds a VS Code-style colored scrollbar minimap to GitHub Pull Request diff pages.**
+**A lightweight, zero-dependency browser extension that adds a VS Code-style colored scrollbar minimap to long GitHub Pull Request pages so you can visually jump directly to massive blocks of red (deletions) or green (additions) without endless scrolling.**
 
 ![Manifest V3](https://img.shields.io/badge/Manifest-V3-blue)
 ![License](https://img.shields.io/badge/License-MIT-green)
