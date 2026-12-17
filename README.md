@@ -1,4 +1,6 @@
 <div align="center">
+
+   
 <img width="256" height="256" alt="icon" src="https://github.com/user-attachments/assets/b256c57a-542c-4f2f-b704-727f8805bda5" />
 
 # 🗺️ PR-Diff Minimap
