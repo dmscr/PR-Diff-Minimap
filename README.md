@@ -67,7 +67,6 @@ PR-Diff-Minimap/
 ├── src/
 │   ├── content.js      # DOM scanner, minimap renderer, and scroll sync
 │   └── styles.css      # Minimalist overlay & hover state styling
-├── .gitignore
 ├── LICENSE
 ├── manifest.json       # Manifest V3 configuration & GitHub content script match
 ├── README.md
