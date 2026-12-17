@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "PR-Diff Minimap",
+  "version": "1.0.0",
+  "description": "A VS Code-style minimap of additions and deletions for GitHub Pull Requests.",
+  "icons": {
+    "16": "icon.png",
+    "32": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://github.com/*"],
+      "js": ["src/content.js"],
+      "css": ["src/styles.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
