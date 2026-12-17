@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "PR-Diff Minimap",
+  "version": "1.0.0",
+  "description": "Adds a VS Code-style colored scrollbar minimap to GitHub Pull Request diff pages for fast navigation.",
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  },
+  "permissions": [],
+  "host_permissions": [
+    "https://github.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://github.com/*"
+      ],
+      "css": [
+        "src/styles.css"
+      ],
+      "js": [
+        "src/content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
